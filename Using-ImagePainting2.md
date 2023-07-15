@@ -1,6 +1,6 @@
 ### Actions screen
 
-![actions](https://github.com/jbreizh/imagepainting2/assets/2498942/1c79e7a2-3959-45e6-920f-e6c12a6b9c20)
+![actions](https://github.com/jbreizh/imagepainting2/assets/2498942/ccce08ab-8c21-491a-872e-453c2d9c1a14)
 
 * **File :** Select a Bitmap on the ESP8266 flash memory.
 
@@ -21,7 +21,7 @@
 
 ### Settings screen
 
-![settings](https://github.com/jbreizh/imagepainting2/assets/2498942/ab65d2e2-8958-4a22-beeb-a6b0e04fa8f0)
+![settings](https://github.com/jbreizh/imagepainting2/assets/2498942/70ec76de-319c-4442-aa0e-a37509a79aeb)
 
 * **Delay :** Time between two frames in ms.
 * **Brightness :** Brightness of the LED Strip. Value possible 0 (black) to 255 (full).
@@ -48,7 +48,7 @@
 
 ### Upload screen
 
-![upload](https://github.com/jbreizh/imagepainting2/assets/2498942/99c6d391-6c76-46f4-933f-0ce9148aa99f)
+![upload](https://github.com/jbreizh/imagepainting2/assets/2498942/68e34657-a98b-4445-a984-21305a60d070)
 
 * **File :** Select a file on your smartphone. Preview is for image only.
 
@@ -65,7 +65,7 @@
 
 ### System screen
 
-![system](https://github.com/jbreizh/imagepainting2/assets/2498942/6f3cd44d-44c6-4525-8a29-5bae33b7230f)
+![system](https://github.com/jbreizh/imagepainting2/assets/2498942/4ca7e285-74c9-427f-88fe-bb88293bddb1)
 
 * **Led :** Number of led attach to the ESP8266.
 * **filesystem :** Memory use on the ESP8266.
