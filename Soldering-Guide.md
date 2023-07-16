@@ -1,7 +1,4 @@
-# Hardware Assembly
-
-The following hardware assembly are 100% working for me.
- but could be improve by adding a capacitor to filter the power and a level schifter to convert the 3.3v logic to 5v for the LEDs. The best option will be this shield [Hex Wemos D1 Mini Wi-Fi LED Controller](https://www.evilgeniuslabs.org/hex-wemos-d1-mini-wifi-led-controller) from Evil Genius.
+The following assembly are 100% working for me, but could be improve by adding a capacitor to filter the power and a level schifter to convert the 3.3v logic to 5v for the LEDs.
 
 All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
 
