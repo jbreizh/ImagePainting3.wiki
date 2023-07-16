@@ -1,4 +1,4 @@
-# LED Strip
+## LED Strip
 
 ```
 #define FEATURE DotStarBgrFeature // Neopixels : NeoGrbFeature / Dotstars : DotStarBgrFeature
@@ -7,7 +7,7 @@
 
 I have test with success Dotstars (aka APA102) and Neopixels (aka WS2812B). I have selected the fastest METHOD for this two type of LED, but you can find more options at the [NeoPixelBus](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neo-methods) dedicated page. If you have a problem with color try to select the right FEATURE : Brg, Grb, Rgb... are the order of the Red, Green and Blue component inside each LED which can vary.
 
-# Push button
+## Push button
 
 ```
 #define BUTTON      // Decomment this to use BUTTON
@@ -44,7 +44,7 @@ boolean ISBTNBHOLD = false;
 
 * **DEBOUNCETIME :** DEBOUNCETIME can be tweak to have a good button response without false detection.
 
-### Wifi
+## Wifi
 
 ```
 //#define STA       // Decomment this to use STA mode instead of AP
@@ -72,7 +72,7 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 
 * **SSID and PASSWORD :** you have to set your router ssid and password if you use STA mode.
 
-### DNS
+## DNS
 
 ```
 //#define DNS       // Decomment this to use DNS
