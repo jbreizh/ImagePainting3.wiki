@@ -38,7 +38,7 @@ boolean ISBTNBHOLD = false;
 // end BUTTON-----------
 ```
 
-* **Change the PIN :** I use D3 and D4 on purpose for my Wemos D1. This is internal Pull-Up Pin, so check the specification of your board before changing those PIN.
+* **BTNA_PIN and BTNB_PIN :** I use D3 and D4 on purpose for my Wemos D1. This is internal Pull-Up Pin, so check the specification of your board before changing those PIN.
 
 * **HOLDTIME :** HOLDTIME can be tweak to have a shorter/longer "long click".
 
@@ -78,4 +78,4 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 //#define DNS       // Decomment this to use DNS
 ```
 
-DNS can be useful in AP mode to retrieve easily the webpage when connected to the ESP8266. In my test, it's not so efficient on android as notification use a browser that is not very html5 compatible. It don't hurt the code so i let it as an option, but i don't use it anymore.
+DNS can be useful in AP mode to retrieve easily the webpage when connected to the ESP8266. In my test, it's not so efficient on android as notification use a browser that is not very html5 compatible. It don't hurt the code so i let it as an option.
