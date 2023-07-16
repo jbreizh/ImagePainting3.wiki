@@ -1,4 +1,4 @@
-Welcome to the imagepainting2 wiki!
+# Welcome to the imagepainting2 wiki!
 
 + [Electronic](https://github.com/jbreizh/imagepainting2/wiki/electronic)
 + [ESP8266 Code](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
