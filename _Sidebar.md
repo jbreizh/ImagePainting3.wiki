@@ -1,5 +1,5 @@
 + [Home](https://github.com/jbreizh/imagepainting2/wiki)
 + [Electronic](https://github.com/jbreizh/imagepainting2/wiki/electronic)
-+ [ESP8266](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
++ [ESP8266 Code](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
 + [User Manual](https://github.com/jbreizh/imagepainting2/wiki/User-Manual)
 + [Examples](https://github.com/jbreizh/imagepainting2/wiki/examples)
