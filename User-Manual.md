@@ -1,4 +1,4 @@
-### Actions screen
+# Actions screen
 
 ![actions](https://github.com/jbreizh/imagepainting2/assets/2498942/ccce08ab-8c21-491a-872e-453c2d9c1a14)
 
@@ -19,7 +19,7 @@
   * **Play :** Play or pause your running animation
   * **Stop :** Turn off your LED Strip. Stop your running animation.
 
-### Settings screen
+# Settings screen
 
 ![settings](https://github.com/jbreizh/imagepainting2/assets/2498942/70ec76de-319c-4442-aa0e-a37509a79aeb)
 
@@ -34,9 +34,13 @@
   * **Repeat ?** [x] Activate the repetition according to **Repeat**
   * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
 
+![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/1e234318-8d18-45ab-a916-dd05e7d9e091)
+
 * **Pause :** Number of line between two pause during the animation. This value is use by this two checkboxes :
   * **Pause?** [x] The animation is pause each **Pause** line(s)
   * **Cut?** [x] The animation is cut each **Pause** line(s)
+
+![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/48fb12ed-bfad-4305-a97a-603ee46b06a7)
 
 * **Color :** Color use by **Light** and **Endcolor ?**. This value is use by this two checkboxes :
   * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Usefull when the Bitmap doesn't end with a black line.
@@ -46,7 +50,7 @@
   * **Save :** Save current settings to the ESP8266. This allow you to Restore your settings after a shutdown.
   * **Restore :** Restore current settings from the ESP8266.
 
-### Upload screen
+# Upload screen
 
 ![upload](https://github.com/jbreizh/imagepainting2/assets/2498942/68e34657-a98b-4445-a984-21305a60d070)
 
@@ -63,7 +67,7 @@
   * **Upload Convert :** Convert and Upload selected image file to the ESP8266. 
   * **Download Convert :** Convert and Download selected image file to your smartphone.
 
-### System screen
+# System screen
 
 ![system](https://github.com/jbreizh/imagepainting2/assets/2498942/4ca7e285-74c9-427f-88fe-bb88293bddb1)
 
