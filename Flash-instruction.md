@@ -1,4 +1,4 @@
-# Arduino IDE
+## Arduino IDE
 
 You need to install the following board/tool/library :
 
@@ -10,7 +10,7 @@ You need to install the following board/tool/library :
 
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) - The JSON library for Arduino
 
-# Choose your frontend
+## Choose your frontend
 
 There is two frontend call "Simple" and "Smartphone" that can be find inside /FrontEnd :
 
@@ -20,7 +20,7 @@ There is two frontend call "Simple" and "Smartphone" that can be find inside /Fr
 
 To change the frontend, simply copy the content of "/FrontEnd/Simple" or "/FrontEnd/Smartphone" inside "/ESP8266/imagePainting2/data" and upload the data by clicking to "ESP8266 LittleFS Data Upload". 
 
-# Flash instruction
+## Flash instruction
 
 * Tweak the code for your hardware and wifi.
 
