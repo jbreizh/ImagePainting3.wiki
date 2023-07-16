@@ -61,8 +61,8 @@ This section of the code define the Wifi :
 ```
 // WIFI --------------
 #ifdef STA // STA Mode
-const char* ssid = "Moto C Plus 1105"; // your wifi ssid for STA mode
-const char* password = "12345678"; // your wifi password for AP mode
+const char* ssid = "SSID"; // your wifi ssid for STA mode
+const char* password = "PASSWORD"; // your wifi password for AP mode
 #else // AP Mode
 const char* ssid = "imagePainting"; // wifi ssid for AP mode
 IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
