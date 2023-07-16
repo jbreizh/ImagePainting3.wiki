@@ -1,7 +1,7 @@
 ##  Welcome to the imagepainting2 wiki!
 
-+ [Electronic](https://github.com/jbreizh/imagepainting2/wiki/electronic)
-+ [ESP8266 Code](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
++ [Electronic wiring](https://github.com/jbreizh/imagepainting2/wiki/electronic-wiring)
++ [ESP8266 code](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
 + [Flash instruction](https://github.com/jbreizh/imagepainting2/wiki/Flash-instruction)
 + [User Manual](https://github.com/jbreizh/imagepainting2/wiki/User-Manual)
 + [About Picture](https://github.com/jbreizh/imagepainting2/wiki/About-Picture)
