@@ -10,11 +10,11 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 
 * **USB Battery bank :** I use sony CP-V3A for 119 LEDS. Take care of the output amps and use regular USB.
 
-* **ESP8266 Board :** I use Wemos D1 mini clone, but i should work on other ESP8266 board.
+* **ESP8266 Board :** I use Wemos D1 mini clone, but it should work on other ESP8266 board.
 
 * **LED Strip :** I use APA102 (Dotstars) but it also work with WS2812 (Neopixels).
 
-* **Push Button (optional) :** I use pus button from arduino starter kit, but any push button should be good.
+* **Push Button (optional) :** I use push button from arduino starter kit, but any push button should be good.
 
 ## Wiring
 
