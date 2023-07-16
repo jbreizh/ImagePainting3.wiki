@@ -36,7 +36,7 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 
 * **Push Button :** You must use GPIO0 and GPIO2 internal Pull-Up PIN (label D3 and D4 on Wemos D1 mini).
 
-### USB plug
+## USB plug
 
 ![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/43aec3fe-0abb-4169-9c70-96156f9ad114)
 
