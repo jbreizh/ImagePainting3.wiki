@@ -4,7 +4,7 @@ You need to install the following board/tool/library :
 
 * [ESP8266](https://github.com/esp8266/Arduino) - The ESP8266 core for Arduino
 
-* [arduino-esp8266littlefs-plugin](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin/releases) - The Arduino plugin to upload LittleFS filesystems to ESP8266
+* [arduino-esp8266littlefs-plugin](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin) - The Arduino plugin to upload LittleFS filesystems to ESP8266
  
 * [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) - The Adafruit enhanced NeoPixel support library
 
