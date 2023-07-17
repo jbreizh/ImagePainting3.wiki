@@ -8,18 +8,18 @@
 
 ## Build examples
 
-![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/680d039c-bb8a-48d0-82e4-b1c732d899fe)
+![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/e928ec96-9e71-48d4-bfb5-6262b62b62a5)
 
 **WARNING :** The side where the LED strip connect to the ESP8266 is the bottom of the picture.
 
 * **Handle:**
 
-![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/7eaabc54-4d86-4ef6-924f-802bb6deb5c0)
+![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/c4b4687b-770e-4312-a534-fa7faae636cb)
 
 * **Battery:**
 
-![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/8de2cba0-4675-4e20-bd8f-197aa2649709)
+![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/4c94a53e-ec53-465e-a822-842c6b939ff4)
 
 * **ESP8266 board:**
 
-![help3](https://github.com/jbreizh/imagepainting2/assets/2498942/37c18c1e-4610-42ba-a4fd-355880f12e3c)
+![help3](https://github.com/jbreizh/imagepainting2/assets/2498942/e5107eb9-0e00-48d6-ade5-5a392b17fe4b)
