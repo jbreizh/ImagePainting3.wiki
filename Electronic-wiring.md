@@ -4,7 +4,7 @@
 
 * All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
 
-* The following assembly are 100% working for me, but take note that LED strip need 5V logic and ESP8266 provide 3.3V logic. So you may need a level schifter to convert the 3.3v logic to 5v logic.
+* The following wiring is 100% working for me, but take note that LED strip need 5V logic and ESP8266 provide 3.3V logic. So you may need a level schifter to convert the 3.3v logic to 5v logic.
 
 ## Supplies
 
