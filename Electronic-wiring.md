@@ -43,3 +43,14 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 * Take care of the polarity to avoid drama.
 
 * Each LED need around 50mA full brightness, so 3A max for 60 LEDs and 7.2A max for 144 LEDS !
+
+## Examples for APA102 and Wemos D1 mini
+
+* **Front :**
+
+![help7](https://github.com/jbreizh/imagepainting2/assets/2498942/34187778-65a2-4fae-929d-930e747e8898)
+
+* **Back :**
+
+![help8](https://github.com/jbreizh/imagepainting2/assets/2498942/7f7b91f8-858e-4c70-9553-46976f937714)
+
