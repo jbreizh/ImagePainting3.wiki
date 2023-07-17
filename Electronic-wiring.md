@@ -52,11 +52,12 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 
 ## Examples for APA102 and Wemos D1 mini
 
-* **Front :**
+* **ESP8266 board :**
 
 ![help7](https://github.com/jbreizh/imagepainting2/assets/2498942/34187778-65a2-4fae-929d-930e747e8898)
 
-* **Back :**
-
 ![help8](https://github.com/jbreizh/imagepainting2/assets/2498942/627c7ee6-5947-41cf-978c-95f79ce37025)
 
+* **Button board :**
+
+![help9](https://github.com/jbreizh/imagepainting2/assets/2498942/7db456f6-80e9-446e-93a0-c7682d5683ad)
