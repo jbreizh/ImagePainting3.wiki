@@ -10,7 +10,7 @@
 
 ![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/680d039c-bb8a-48d0-82e4-b1c732d899fe)
 
-WARNING : The side where the LED strip connect to the ESP8266 is the bottom of the picture.
+**WARNING :** The side where the LED strip connect to the ESP8266 is the bottom of the picture.
 
 * **Handle:**
 
