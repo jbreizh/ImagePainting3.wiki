@@ -1,4 +1,5 @@
 + [Home](https://github.com/jbreizh/imagepainting2/wiki)
++ [Build frame](https://github.com/jbreizh/imagepainting2/wiki/Build-frame)
 + [Electronic wiring](https://github.com/jbreizh/imagepainting2/wiki/electronic-wiring)
 + [ESP8266 code](https://github.com/jbreizh/imagepainting2/wiki/ESP8266-code)
 + [Flash instruction](https://github.com/jbreizh/imagepainting2/wiki/Flash-instruction)
