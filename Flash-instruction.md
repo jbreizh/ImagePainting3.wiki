@@ -12,7 +12,7 @@ You need to install the following board/tool/library :
 
 ## Choose your frontend
 
-There is two frontend call "Simple" and "Smartphone" that can be find inside /FrontEnd :
+There is two frontend call **Simple** and **Smartphone** that can be find inside "/FrontEnd" :
 
 * **Simple :** This is a basic frontend that take less memory space on the ESP8266 (60ko/4Mo).
 
