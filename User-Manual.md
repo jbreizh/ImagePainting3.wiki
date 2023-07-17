@@ -6,7 +6,7 @@
 
 * **Actions :**
   * **Download :** Download selected file to your smartphone.
-  * **Delete :** Delete selected file from ESP8266. "welcome.bmp" can't be erase as system files.
+  * **Delete :** Delete selected file from ESP8266.
 
 * **Options :**
   * **Start :** Select the beginning of your animation
