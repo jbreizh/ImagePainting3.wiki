@@ -24,7 +24,7 @@ NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
 #define BUTTON      // Decomment this to use BUTTON
 ```
 
-The 2 push buttons are optional. ImagePainting2 always work from the smartphone and you still need your smartphone to upload Bitmap or tweak parameters. However, it's more convenient to launch your animation with a button than clicking on a touch screen.
+The 2 push buttons are optional. However, it's more convenient to launch your animation with a button than clicking on a touch screen.
 
 By default, ImagePainting2 handle the 2 push buttons (BTNA and BTNB) like this :
 
