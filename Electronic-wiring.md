@@ -1,10 +1,10 @@
 ## Introduction
 
-The following assembly are 100% working for me, but could be improve by adding a level schifter to convert the 3.3v logic to 5v for the LEDs.
-
 ![wemosD1](https://github.com/jbreizh/imagepainting2/assets/2498942/b381618d-2e9f-49a7-a13b-a27542d11f57)
 
-All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
+* All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
+
+* The following assembly are 100% working for me, but take note that LED strip need 5V logic and ESP8266 provide 3.3V logic. So you may need a level schifter to convert the 3.3v logic to 5v logic.
 
 ## Supplies
 
