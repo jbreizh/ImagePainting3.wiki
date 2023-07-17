@@ -1,6 +1,6 @@
 ## Introduction
 
-The following assembly are 100% working for me, but could be improve by adding a capacitor to filter the power and a level schifter to convert the 3.3v logic to 5v for the LEDs.
+The following assembly are 100% working for me, but could be improve by adding a level schifter to convert the 3.3v logic to 5v for the LEDs.
 
 ![wemosD1](https://github.com/jbreizh/imagepainting2/assets/2498942/b381618d-2e9f-49a7-a13b-a27542d11f57)
 
@@ -10,35 +10,41 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 
 ![hardware](https://user-images.githubusercontent.com/2498942/68552594-e7a07400-0418-11ea-9d8a-11a54ea146d7.jpg)
 
-* **USB Battery bank :** I use sony CP-V3A for 119 LEDS. Take care of the output amps and use regular USB.
+* **USB Battery bank :** I use sony CP-V3A for 119 LEDS. Take care of the output amps.
 
 * **ESP8266 Board :** I use Wemos D1 mini clone, but it should work on other ESP8266 board.
 
 * **LED Strip :** I use APA102 (Dotstars) but it also work with WS2812 (Neopixels).
 
-* **Push Button (optional) :** I use push button from arduino starter kit, but any push button should be good.
+* **Capacitor (optional) :** I use a capacitor 16V 100uF from arduino starter kit, but other "big" capacitor should be good.
+
+* **Push Button (optional) :** I use two push button from arduino starter kit, but any push button should be good.
 
 ## Wiring
 
 ### WS2812(Neopixels)
 
-![help6](https://github.com/jbreizh/imagepainting2/assets/2498942/1aa6b137-1185-404d-8f85-e662ab6b1607)
+![help6](https://github.com/jbreizh/imagepainting2/assets/2498942/a2ed1ca7-012d-44b5-bde1-299c55649747)
 
 * **LED Strip :** You must use GPIO3 PIN as specify [here](https://github.com/Makuna/NeoPixelBus/wiki/ESP8266-NeoMethods#neoesp8266dma800kbpsmethod)(label RX on Wemos D1 mini).
 
 * **Push Button :** You must use GPIO0 and GPIO2 internal Pull-Up PIN (label D3 and D4 on Wemos D1 mini).
 
+* **Capacitor :** Its goal is to filter the power. Take care of the polarity to avoid drama.
+
 ### APA102 (Dotstars)
 
-![help5](https://github.com/jbreizh/imagepainting2/assets/2498942/93eb70e1-864a-4fa1-8a69-c538de8c8732)
+![help5](https://github.com/jbreizh/imagepainting2/assets/2498942/16a1b05c-293e-483c-9605-0149d23bc5c7)
 
 * **LED Strip :** You must use the hardware SPI pin from your board (DATA = MOSI and CLOCK = SCLK). For the Wemos D1 mini MOSI is D7 and SCLK is D5.
 
 * **Push Button :** You must use GPIO0 and GPIO2 internal Pull-Up PIN (label D3 and D4 on Wemos D1 mini).
 
+* **Capacitor :** Its goal is to filter the power. Take care of the polarity to avoid drama.
+
 ## USB plug
 
-![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/43aec3fe-0abb-4169-9c70-96156f9ad114)
+![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/e6e390c3-ab58-4e18-b6b0-9ea38d1ecbb6)
 
 * Take care of the polarity to avoid drama.
 
