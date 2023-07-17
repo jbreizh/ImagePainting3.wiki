@@ -90,3 +90,14 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 ```
 
 DNS can be useful in AP mode to retrieve easily the webpage when connected to the ESP8266. In my test, it's not so efficient on android as notification use a browser that is not very html5 compatible. It don't hurt the code so i let it as an option.
+
+This section of the code define the DNS :
+
+```
+// DNS --------------
+#ifdef DNS
+DNSServer dnsServer;
+const byte DNS_PORT = 53;
+#endif
+// end DNS -----------
+```
