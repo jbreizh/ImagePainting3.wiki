@@ -58,5 +58,5 @@ All the drawing/information are for the Wemos D1 mini and clone, if you use an o
 
 * **Back :**
 
-![help8](https://github.com/jbreizh/imagepainting2/assets/2498942/7f7b91f8-858e-4c70-9553-46976f937714)
+![help8](https://github.com/jbreizh/imagepainting2/assets/2498942/627c7ee6-5947-41cf-978c-95f79ce37025)
 
