@@ -34,17 +34,17 @@
   * **Repeat ?** [x] Activate the repetition according to **Repeat**
   * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
 
-![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/1e234318-8d18-45ab-a916-dd05e7d9e091)
+![settingsRepeat](https://github.com/jbreizh/imagepainting2/assets/2498942/a8f97997-0964-47c1-a004-74c9422ceef6)
 
 * **Vertical Cut :** Number of column between two vertical cut during the animation.
   * **Vertical Cut Off?** [x] The animation is vertical cut to blank each **Vertical Cut** column(s)
   * **Vertical Cut Color?** [x] The animation is vertical cut to color each **Vertical Cut** column(s)
 
-![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/48fb12ed-bfad-4305-a97a-603ee46b06a7)
-
 * **Horizontal Cut :** Number of line between two horizontal cut during the animation.
   * **Horizontal Cut Off?** [x] The animation is horizontal cut to blank each **Horizontal Cut** line(s)
   * **Horizontal Cut Color?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
+
+![settingsVerticalCut](https://github.com/jbreizh/imagepainting2/assets/2498942/77349482-1a29-4ad6-8202-5704f6f0b424)
 
 * **Color :** Color use by **Vertical Cut Color?** ; **Horizontal Cut Color?** ; **Endcolor ?** and the **Light** button.
   * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Useful when the Bitmap doesn't end with a black line.
