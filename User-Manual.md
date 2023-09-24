@@ -26,31 +26,35 @@
 * **Delay :** Time between two frames in ms.
 * **Brightness :** Brightness of the LED Strip. Value possible 0 (black) to 255 (full).
 
-* **Countdown :** Time in ms before launching the animation. This value is use by this checkbox :
+* **Countdown :** Time in ms before launching the animation.
   * **Countdown ?** [x] The animation is start after **Countdown** ms.
 
-* **Repeat :** Number of times the Bitmap is animate. This value is use by this three checkboxes :
+* **Repeat :** Number of times the Bitmap is animate.
   * **Invert ?** [x] The animation start with the end of the Bitmap
   * **Repeat ?** [x] Activate the repetition according to **Repeat**
   * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
 
 ![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/1e234318-8d18-45ab-a916-dd05e7d9e091)
 
-* **Pause :** Number of line between two pause during the animation. This value is use by this two checkboxes :
-  * **Pause?** [x] The animation is pause each **Pause** line(s)
-  * **Cut?** [x] The animation is cut each **Pause** line(s)
+* **Vertical Cut :** Number of column between two vertical cut during the animation.
+  * **Vertical Cut Off?** [x] The animation is vertical cut to blank each **Vertical Cut** column(s)
+  * **Vertical Cut Color?** [x] The animation is vertical cut to color each **Vertical Cut** column(s)
 
 ![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/48fb12ed-bfad-4305-a97a-603ee46b06a7)
 
-* **Color :** Color use by **Light** and **Endcolor ?**. This value is use by this two checkboxes :
-  * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Usefull when the Bitmap doesn't end with a black line.
-  * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is pause/stop or end. Usefull for special effect.
+* **Horizontal Cut :** Number of line between two horizontal cut during the animation.
+  * **Horizontal Cut Off?** [x] The animation is horizontal cut to blank each **Horizontal Cut** line(s)
+  * **Horizontal Cut Color?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
+
+* **Color :** Color use by **Vertical Cut Color?** ; **Horizontal Cut Color?** ; **Endcolor ?** and the **Light** button.
+  * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Useful when the Bitmap doesn't end with a black line.
+  * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is pause/stop or end. Useful for special effect.
 
 * **Actions :**
   * **Save :** Save current settings to the ESP8266. This allow you to Restore your settings after a shutdown.
   * **Restore :** Restore current settings from the ESP8266.
 
-## Upload screen
+## Convert screen
 
 ![upload](https://github.com/jbreizh/imagepainting2/assets/2498942/68e34657-a98b-4445-a984-21305a60d070)
 
@@ -58,18 +62,33 @@
 
 * **Options :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
-  * **Bottom to top ?** [x] Change animation side from "Left to Right" to "Bottom to Top". Usefull for vertical Bitmap.
+  * **Orientation :** Change the orientation of the Bitmap. Useful for vertical Bitmap.
   * **Pixels :** Change the number of pixels. The Bitmap is put in the center of the LED strip.
-  * **Line Cut :** Cut horizontal black line of the specify width in the Bitmap.
 
 * **Actions :**
   * **Upload Original :** Upload directly selected file to the ESP8266.
   * **Upload Convert :** Convert and Upload selected image file to the ESP8266. 
   * **Download Convert :** Convert and Download selected image file to your smartphone.
 
+## Generate screen
+
+TO DO
+
+* **Effect :** Select a effect to generate.
+
+* **Options :**
+  * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
+  * **Orientation :** Change the orientation of the Bitmap. Useful for vertical Bitmap.
+  * **Pixels :** Change the number of pixels. The Bitmap is put in the center of the LED strip.
+
+* **Actions :**
+  * **Refresh Generate :** Refresh the effect.
+  * **Upload Generate :** Convert and Upload selected effect to the ESP8266. 
+  * **Download Generate :** Convert and Download selected effect to your smartphone.
+
 ## System screen
 
 ![system](https://github.com/jbreizh/imagepainting2/assets/2498942/4ca7e285-74c9-427f-88fe-bb88293bddb1)
 
-* **Led :** Number of led attach to the ESP8266.
-* **filesystem :** Memory use on the ESP8266.
+* **Pixels :** Number of pixels attach to the ESP8266.
+* **Filesystem :** Memory use on the ESP8266.
