@@ -14,8 +14,8 @@
   * **Duration :** Show the estimated duration of the animation. If you change the duration, it will change the delay to fit your need.
 
 * **Actions :**
-  * **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your runnig animation.
-  * **Burn :** Set the LED Strip to the first line of the Bitmap for special effect. Stop your animation.
+  * **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your running animation.
+  * **Burn :** Set the LED Strip to the first column of the Bitmap for special effect. Stop your running animation.
   * **Play :** Play or pause your running animation
   * **Stop :** Turn off your LED Strip. Stop your running animation.
 
