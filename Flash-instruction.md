@@ -14,7 +14,7 @@ You need to install the following board/tool/library :
 
 ![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/90b8742d-5d97-4274-b537-94194841f862)
 
-There is two fron tend call **Simple** and **Smartphone** that can be find inside "/FrontEnd" :
+There is two front end call **Simple** and **Smartphone** that can be find inside "/FrontEnd" :
 
 * **Simple :** This is a basic front end that take less ESP8266 memory space (75ko/4Mo).
 
