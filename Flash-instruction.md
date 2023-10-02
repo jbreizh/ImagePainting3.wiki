@@ -22,6 +22,8 @@ To change the frontend, simply copy the content of "/FrontEnd/Simple" or "/Front
 
 ## Flash instruction
 
+![help1](https://github.com/jbreizh/imagepainting2/assets/2498942/685a13d7-a0cf-4b02-a2d4-7ff717e639ef)
+
 * Tweak the code for your hardware and wifi.
 
 * Tweak the ESP8266 to max out its possibility. For exemple, for the Wemos D1, the CPU can be set to 160Mhz and the FS to 3MB.
