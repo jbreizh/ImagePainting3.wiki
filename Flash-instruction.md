@@ -10,15 +10,17 @@ You need to install the following board/tool/library :
 
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) - The JSON library for Arduino
 
-## Choose your frontend
+## Choose your front end
 
-There is two frontend call **Simple** and **Smartphone** that can be find inside "/FrontEnd" :
+![help2](https://github.com/jbreizh/imagepainting2/assets/2498942/90b8742d-5d97-4274-b537-94194841f862)
 
-* **Simple :** This is a basic frontend that take less memory space on the ESP8266 (60ko/4Mo).
+There is two fron tend call **Simple** and **Smartphone** that can be find inside "/FrontEnd" :
 
-* **Smartphone :** This is a nicer frontend for smartphone screen that use [Onsen Ui](https://onsen.io/) but it take more memory space on the ESP8266 (500ko/4Mo).
+* **Simple :** This is a basic front end that take less ESP8266 memory space (75ko/4Mo).
 
-To change the frontend, simply copy the content of "/FrontEnd/Simple" or "/FrontEnd/Smartphone" inside "/ESP8266/imagePainting2/data" and upload the data by clicking to "ESP8266 LittleFS Data Upload". 
+* **Smartphone :** This is a nicer front end for smartphone screen that use [Onsen Ui](https://onsen.io/) that take more ESP8266 memory space (550ko/4Mo).
+
+To change the front end, simply copy the content of "/FrontEnd/Simple" or "/FrontEnd/Smartphone" inside "/ESP8266/imagePainting2/data".
 
 ## Flash instruction
 
