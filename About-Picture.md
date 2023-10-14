@@ -6,7 +6,7 @@ Hopefully, the frontend build in upload tool do all the conversion for you.
 
 ## Picture on the ESP8266
 
-![AboutPicture01](images/AboutPicture/AboutPicture01.png)
+[[/images/AboutPicture/AboutPicture01.png|AboutPicture01]]
 
 * Only Bitmap with 24 bits per pixel (or 8 bits per color) are supported. If there is a problem with such a Bitmap, try to save it in bmp3 format.
 * Your Bitmap must be rotate by 90°. ImagePainting2 will display Bitmap line by line from the left to the right.
@@ -14,6 +14,6 @@ Hopefully, the frontend build in upload tool do all the conversion for you.
 
 ## Bitmap specification
 
-![AboutPicture02](images/AboutPicture/AboutPicture02.png)
+[[/images/AboutPicture/AboutPicture03.png|AboutPicture02]]
 
-![AboutPicture02](images/AboutPicture/AboutPicture02.png)
+[[/images/AboutPicture/AboutPicture03.png|AboutPicture03]]

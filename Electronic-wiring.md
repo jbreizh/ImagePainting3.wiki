@@ -1,6 +1,6 @@
 ## Introduction
 
-![wemosD1](https://github.com/jbreizh/imagepainting2/assets/2498942/b381618d-2e9f-49a7-a13b-a27542d11f57)
+[[/images/ElectronicWiring/ElectronicWiring01.png|ElectronicWiring01]]
 
 * All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
 
@@ -8,7 +8,7 @@
 
 ## Supplies
 
-![hardware](https://user-images.githubusercontent.com/2498942/68552594-e7a07400-0418-11ea-9d8a-11a54ea146d7.jpg)
+[[/images/ElectronicWiring/ElectronicWiring02.png|ElectronicWiring02]]
 
 * **USB Battery bank :** I use sony CP-V3A for 119 LEDS. Take care of the output amps.
 
@@ -24,7 +24,7 @@
 
 ### WS2812(Neopixels)
 
-![help6](https://github.com/jbreizh/imagepainting2/assets/2498942/a2ed1ca7-012d-44b5-bde1-299c55649747)
+[[/images/ElectronicWiring/ElectronicWiring03.png|ElectronicWiring03]]
 
 * **LED Strip :** You must use GPIO3 PIN as specify [here](https://github.com/Makuna/NeoPixelBus/wiki/ESP8266-NeoMethods#neoesp8266dma800kbpsmethod)(label RX on Wemos D1 mini).
 
@@ -34,7 +34,8 @@
 
 ### APA102 (Dotstars)
 
-![help5](https://github.com/jbreizh/imagepainting2/assets/2498942/16a1b05c-293e-483c-9605-0149d23bc5c7)
+
+[[/images/ElectronicWiring/ElectronicWiring04.png|ElectronicWiring04]]
 
 * **LED Strip :** You must use the hardware SPI pin from your board (DATA = MOSI and CLOCK = SCLK). For the Wemos D1 mini MOSI is D7 and SCLK is D5.
 
@@ -44,7 +45,7 @@
 
 ## USB plug
 
-![help4](https://github.com/jbreizh/imagepainting2/assets/2498942/e6e390c3-ab58-4e18-b6b0-9ea38d1ecbb6)
+[[/images/ElectronicWiring/ElectronicWiring05.png|ElectronicWiring05]]
 
 * Take care of the polarity to avoid drama.
 
@@ -54,10 +55,10 @@
 
 * **ESP8266 board :**
 
-![help7](https://github.com/jbreizh/imagepainting2/assets/2498942/7d19f3d7-2997-4f83-a00f-31140ee73c26)
+[[/images/ElectronicWiring/ElectronicWiring06.png|ElectronicWiring06]]
 
-![help8](https://github.com/jbreizh/imagepainting2/assets/2498942/627c7ee6-5947-41cf-978c-95f79ce37025)
+[[/images/ElectronicWiring/ElectronicWiring07.png|ElectronicWiring07]]
 
 * **Button board :**
 
-![help9](https://github.com/jbreizh/imagepainting2/assets/2498942/7db456f6-80e9-446e-93a0-c7682d5683ad)
+[[/images/ElectronicWiring/ElectronicWiring08.png|ElectronicWiring08]]
