@@ -34,8 +34,8 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 ```
 CORS is a nice to protect you on the web, but not so much when you want to make request directly on the ESP8266.
 
-* **CORS support disable :** The frontend (html+js+css) must to be on the ESP8266 flash memory to be serve by the ESP8266 ( ```var address = "192.168.1.1"``` in imagePainting.js). If not, CORS will block all request.
-* **CORS support enable :** The frontend (html+js+css) can be anywhere (```var address = "ESP8266 ip"```in imagePainting.js). CORS will be satisfy. It can be useful to save space the ESP8266 memory as the frontend take 500ko-600ko. It will also boost reactivity as the ESP8266 won't serve the html+js+css. Mainly for debug.
+* **CORS support disable :** The frontend (html+js+css) must to be on the ESP8266 flash memory to be serve by the ESP8266 ( ```var address = "";``` in imagePainting.js). If not, CORS will block all request.
+* **CORS support enable :** The frontend (html+js+css) can be anywhere (```var address = "http://ES.82.66.IP";```in imagePainting.js). CORS will be satisfy. It can be useful to save space the ESP8266 memory as the frontend take 500ko-600ko. It will also boost reactivity as the ESP8266 won't serve the html+js+css. Mainly for debug.
 
 ## LED Strip
 
