@@ -47,8 +47,6 @@
   * **Wait :** Time in ms before launching the animation.
   * **Countdown ?** [x] The animation is start after **Countdown** ms.
 
-  [[/images/UserManual/parameterRepeat.png|PARAMETERREPEAT]]
-  
 * **REPEAT :**
   * **Repeat :** Number of times the animation is render.
   * **Wait :** Pause in pixels between repeat.
@@ -59,8 +57,6 @@
 * **END :**
   * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Useful when the Bitmap doesn't end with a black line.
   * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is pause/stop or end. Useful for special effect.
-
-[[/images/UserManual/parameterVerticalCut.png|PARAMETER]]
 
 * **VERTICAL CUT :**
   * **Vertical Cut :** Number of column between two vertical cut during the animation.
