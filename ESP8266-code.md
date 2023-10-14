@@ -1,3 +1,42 @@
+## Wifi
+
+```
+//#define STA       // Decomment this to use STA mode instead of AP
+```
+
+ImagePainting3 can operate in two separate mode :
+
+* **STA :** As STAtion. In this case, the ESP8266 will connect to your router and be another client of your network. You have to look at the serial monitor of the Arduino IDE during the boot of the ESP8266 to find its IP address. This mode is mainly not interesting, except for debug.
+
+* **AP :** As Access Point. In this case, the ESP8266 will provide his own wifi network and you will connect directly on him. To keep it simple, there is no password and the ESP8266 can be reach at http://192.168.1.1. This is the preferred mode as it is very unlikely to have a wifi router everywhere.
+
+This section of the code define the Wifi parameter in STA and AP mode :
+
+```
+// WIFI --------------
+#ifdef STA // STA Mode
+const char* ssid = "SSID"; // your wifi ssid for STA mode
+const char* password = "PASSWORD"; // your wifi password for AP mode
+#else // AP Mode
+const char* ssid = "imagePainting"; // wifi ssid for AP mode
+IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
+#endif
+// end WIFI -----------
+```
+
+* **SSID and PASSWORD :** you have to set your router ssid and password to use STA mode.
+
+## CORS ( Cross-Origin Resource Sharing )
+
+```
+#define CORS      // Decomment this to support CORS
+
+```
+CORS is a nice to protect you on the web, but not so much when you want to make request directly on the ESP8266.
+
+* **CORS support disable :** The frontend (html+js+css) must to be on the ESP8266 flash memory to be serve by the ESP8266 ( ```var address = "192.168.1.1"``` in imagePainting.js). If not, CORS will block all request.
+* **CORS support enable :** The frontend (html+js+css) can be anywhere (```var address = "ESP8266 ip"```in imagePainting.js). CORS will be satisfy. It can be useful to save space the ESP8266 memory as the frontend take 500ko-600ko. It will also boost reactivity as the ESP8266 won't serve the html+js+css. Mainly for debug.
+
 ## LED Strip
 
 ```
@@ -54,31 +93,3 @@ boolean ISBTNBHOLD = false;
 * **HOLDTIME :** HOLDTIME can be tweak to have a shorter/longer "long click".
 
 * **DEBOUNCETIME :** DEBOUNCETIME can be tweak to have a good button response without false detection.
-
-## Wifi
-
-```
-//#define STA       // Decomment this to use STA mode instead of AP
-```
-
-ImagePainting2 can operate in two separate mode :
-
-* **STA :** As STAtion. In this case, the ESP8266 will connect to your router and be another client of your network. You have to look at the serial monitor of the Arduino IDE during the boot of the ESP8266 to find his IP address. This mode is mainly not interesting, except for debug.
-
-* **AP :** As Access Point. In this case, the ESP8266 will provide his own wifi network and you will connect directly on him. To keep it simple, there is no password and the ESP8266 can be reach at http://192.168.1.1. This is the preferred mode as it is very unlikely to have a wifi router everywhere.
-
-This section of the code define the Wifi :
-
-```
-// WIFI --------------
-#ifdef STA // STA Mode
-const char* ssid = "SSID"; // your wifi ssid for STA mode
-const char* password = "PASSWORD"; // your wifi password for AP mode
-#else // AP Mode
-const char* ssid = "imagePainting"; // wifi ssid for AP mode
-IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
-#endif
-// end WIFI -----------
-```
-
-* **SSID and PASSWORD :** you have to set your router ssid and password to use STA mode.
