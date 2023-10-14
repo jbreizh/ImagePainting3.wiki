@@ -15,7 +15,7 @@ You need to install the following board/tool/library :
 
 ## Flash instruction
 
-[[/images/AboutPicture/FlashInstruction/FlashInstruction01.png|FlashInstruction01]]
+[[/images/FlashInstruction/FlashInstruction01.png|FlashInstruction01]]
 
 * Tweak the code for your hardware and wifi.
 
