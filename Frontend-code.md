@@ -10,7 +10,7 @@ This address variable point to the ESP8266. In 99% of the case, ESP8266 should b
 
 * **Frontend served from the ESP8266 Flash :**
   * **ESP8266 in AP mode :**   ```var address = "";```
-* **Frontend not served from the ESP8266 Flash :***
+* **Frontend not served from the ESP8266 Flash :**
   * **ESP8266 in AP mode :**  ```var address = "192.168.1.1";```
   * **ESP8266 in STA mode :**  ```var address = "ESP.82.66.IP";```
 
