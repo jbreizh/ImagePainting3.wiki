@@ -35,6 +35,7 @@
   * **Delete :** Delete the saved parameter on the ESP8266 flash memory.
 
 * **BITMAP :** Select a Bitmap on the ESP8266 flash memory.
+  * **Warning** In reality the Bitmap is turn +90° and render from top to bottom.
   * **Start :** Select the beginning of your animation
   * **Stop :** Select the end of your animation
 
@@ -75,6 +76,7 @@
 [[/images/UserManual/convert.png|CONVERT]]
 
 * **FILE :** Select a file on your smartphone. Preview is for image only.
+  * **Warning** This is normal that the default angle is +90°. ImagePainting3 will render it from top to bottom.
 
 * **OPTIONS :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
@@ -90,6 +92,7 @@
 [[/images/UserManual/generate.png|GENERATE]]
 
 * **EFFECT :** Select an effect to generate.
+  * **Warning** This is normal that the default angle is +90°. ImagePainting3 will render it from top to bottom.
 
 * **OPTIONS :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
