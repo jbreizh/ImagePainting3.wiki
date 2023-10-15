@@ -2,7 +2,7 @@
 
 [[/images/UserManual/action.png|ACTION]]
 
-* **Options :**
+* **OPTIONS :**
   * **Playlist?** ImagePainting3 will render the playlist
   * **Trigger?** After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
 
@@ -15,11 +15,11 @@
 
 [[/images/UserManual/playlist.png|PLAYLIST]]
 
-* **Playlist :** Select a saved playlist on the ESP8266 flash memory.
+* **PLAYLIST :** Select a saved playlist on the ESP8266 flash memory.
   * **Restore** Restore the saved playlist from the ESP8266 flash memory.
   * **Delete** Delete the saved playlist on the ESP8266 flash memory.
 
-* **Parameter list :** The content of the playlist
+* **PARAMETER LIST :** The content of the playlist
 
 * **BOTTOM MENU :**
   * **Save :** Save playlist on the ESP8266 flash memory.
@@ -46,14 +46,14 @@
 
 * **REPEAT :**
   * **Repeat :** Number of times the animation is render.
-  * **Wait :** Pause in pixels between repeat.
+  * **Wait :** Wait in pixels(frame) between repeat.
   * **Repeat ?** [x] Activate the repetition according to **Repeat**
   * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
   * **Wait ?** [x] The animation is start after **Wait** px.
   
 * **END :**
-  * **Endoff ?** [x] Turn off the LED Strip when the animation is pause/stop or end. Useful when the Bitmap doesn't end with a black line.
-  * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is pause/stop or end. Useful for special effect.
+  * **Endoff ?** [x] Turn off the LED Strip when the animation is wait, pause/stop or end. Useful when the Bitmap doesn't end with a black line.
+  * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is wait, pause/stop or end. Useful for special effect.
 
 * **VERTICAL CUT :**
   * **Vertical Cut :** Number of column between two vertical cut during the animation.
@@ -66,7 +66,7 @@
   * **Horizontal Cut Color?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
   
 * **BOTTOM MENU :**
-  * **Save :** Save current parameters on the flash ESP8266.
+  * **Save :** Save current parameters on the ESP8266 flash memory.
   * **Default :** Blank the parameter.
   * **Add :** Add current parameter to the Playlist and link to playlist screen.
 
@@ -82,14 +82,14 @@
   * **Pixels :** Change the number of pixels. The Bitmap is put in the center of the LED strip.
 
 * **BOTTOM MENU :**
-  * **Upload :** Convert and Upload selected image file to the ESP8266. 
+  * **Upload :** Convert and Upload selected image file to the ESP8266 flash memory. 
   * **Download :** Convert and Download selected image file to your smartphone.
 
 ## Generate screen
 
 [[/images/UserManual/generate.png|GENERATE]]
 
-* **EFFECT :** Select a effect to generate.
+* **EFFECT :** Select an effect to generate.
 
 * **OPTIONS :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
@@ -97,7 +97,7 @@
   * **Pixels :** Change the number of pixels. The Bitmap is put in the center of the LED strip.
 
 * **BOTTOM MENU :**
-  * **Upload :** Convert and Upload selected effect to the ESP8266. 
+  * **Upload :** Convert and Upload selected effect to the ESP8266 flash memory. 
   * **Download :** Convert and Download selected effect to your smartphone.
   * **Refresh :** Refresh the effect.
   
