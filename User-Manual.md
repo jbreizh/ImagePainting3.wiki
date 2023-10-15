@@ -41,11 +41,8 @@
 * **BASIC :**
   * **Delay :** Time between two frames in ms.
   * **Brightness :** Brightness of the LED Strip. Value possible 0 (black) to 255 (full).
-  * **Color :** Color use by **Vertical Cut Color?** ; **Horizontal Cut Color?** ; **Endcolor ?** and the **Light** button.
+  * **Color :** Color use by **Wait ?** ; **Vertical Cut Color ?** ; **Horizontal Cut Color ?** ; **Endcolor ?** and the **Light** button.
   * **Invert ?** [x] The animation start with the end of the Bitmap
-
-  * **Wait :** Time in ms before launching the animation.
-  * **Countdown ?** [x] The animation is start after **Countdown** ms.
 
 * **REPEAT :**
   * **Repeat :** Number of times the animation is render.
