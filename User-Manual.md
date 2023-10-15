@@ -3,8 +3,8 @@
 [[/images/UserManual/action.png|ACTION]]
 
 * **OPTIONS :**
-  * **Playlist ?** ImagePainting3 will render the playlist
-  * **Trigger ?** After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
+  * **Playlist ?** [x] ImagePainting3 will render the playlist
+  * **Trigger ?** [x] After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
 
 * **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen.
 * **Burn :** Set the LED Strip to the first column of the Bitmap for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen
@@ -112,7 +112,7 @@
   * **Pixels :** Number of pixels attach on the ESP8266. 
   
 * **ESP8266 FILELIST :** Select a file on the ESP8266 flash memory.
-  * **Size :** Size in byte of the selected file.
+  * **Size :** Size in byte of the selected file on the ESP8266 flash memory.
   * **Download :** Download the selected file to your smartphone.
   * **Delete :** Delete the selected file from the ESP8266 flash memory..
 
