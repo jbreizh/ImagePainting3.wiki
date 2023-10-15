@@ -19,12 +19,12 @@
   * **Restore** Restore the saved playlist from the ESP8266 flash memory.
   * **Delete** Delete the saved playlist on the ESP8266 flash memory.
 
-* **PARAMETER LIST :** The content of the playlist
+* **PARAMETER LIST :** The parameter in the current playlist.
 
 * **BOTTOM MENU :**
   * **Save :** Save playlist on the ESP8266 flash memory.
-  * **Default** Blank the playlist.
-  * **Fill** Quick link to parameter screen to add a new element in the playlist. 
+  * **Default :** Blank the playlist.
+  * **Fill :** Quick link to parameter screen to add a new element in the playlist. 
  
 ## Parameter screen
 
