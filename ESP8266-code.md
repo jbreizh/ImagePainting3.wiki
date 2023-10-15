@@ -1,12 +1,14 @@
 ## Wifi
 
+**Defaut value :** Wifi in AP mode
+
 ```
 //#define STA       // Decomment this to use STA mode instead of AP
 ```
 
 ImagePainting3 can operate in two separate mode :
 
-* **STA :** As STAtion. In this case, the ESP8266 will connect to your router and be another client of your network. You have to look at the serial monitor of the Arduino IDE during the boot of the ESP8266 to find its IP address. This mode is mainly not interesting, except for debug.
+* **STA :** As STAtion. In this case, the ESP8266 will connect to your router and be another client of your network. You have to look at the serial monitor of the Arduino IDE during the boot of the ESP8266 to find its IP address. This is mainly for debug.
 
 * **AP :** As Access Point. In this case, the ESP8266 will provide his own wifi network and you will connect directly on him. To keep it simple, there is no password and the ESP8266 can be reach at http://192.168.1.1. This is the preferred mode as it is very unlikely to have a wifi router everywhere.
 
@@ -28,16 +30,38 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 
 ## CORS ( Cross-Origin Resource Sharing )
 
-```
-#define CORS      // Decomment this to support CORS
+**Defaut value :** CORS support disable
 
 ```
+//#define CORS      // Decomment this to support CORS
+
+```
+
 CORS is a nice to protect you on the web, but not so much when you want to make request directly on the ESP8266.
 
 * **CORS support disable :** The frontend (html+js+css) must to be on the ESP8266 flash memory to be serve by the ESP8266 ( ```var address = "";``` in imagePainting.js). If not, CORS will block all request.
-* **CORS support enable :** The frontend (html+js+css) can be anywhere (```var address = "http://ES.82.66.IP";```in imagePainting.js). CORS will be satisfy. It can be useful to save space the ESP8266 memory as the frontend take 500ko-600ko. It will also boost reactivity as the ESP8266 won't serve the html+js+css. Mainly for debug.
+* **CORS support enable :** The frontend (html+js+css) can be anywhere (```var address = "http://ES.82.66.IP";```in imagePainting.js). CORS will be satisfy. It can be useful to save space the ESP8266 memory as the frontend take 500ko-600ko. It will also boost reactivity as the ESP8266 won't serve the html+js+css. This is mainly for debug.
+
+This section of the code define the CORS preflight :
+
+```
+#ifdef CORS //CORS enable : respond to preflight
+    if (server.method() == HTTP_OPTIONS)
+    {
+      server.sendHeader("Access-Control-Max-Age", "10000");
+      server.sendHeader("Access-Control-Allow-Methods", "PUT,POST,GET,DELETE");
+      server.sendHeader("Access-Control-Allow-Headers", "*");
+      server.send(200);
+      return;
+    }
+#endif
+```
+
+* **Access-Control-Allow-Methods :** Request method that ESP8266 allow.
 
 ## LED Strip
+
+**Defaut value :** Support for Dotstars (aka APA102)
 
 ```
 #define FEATURE DotStarBgrFeature // Neopixels : NeoGrbFeature / Dotstars : DotStarBgrFeature
@@ -59,13 +83,16 @@ NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
 
 ## Push button
 
+
+**Defaut value :** Push button enable
+
 ```
 #define BUTTON      // Decomment this to use BUTTON
 ```
 
 The 2 push buttons are optional. However, it's more convenient to launch your animation with a button than clicking on a touch screen.
 
-By default, ImagePainting2 handle the 2 push buttons (BTNA and BTNB) like this :
+By default, ImagePainting3 handle the 2 push buttons (BTNA and BTNB) like this :
 
 * **BTNA :** "short click" --> Play/Pause and "long click" --> Burn
 

@@ -14,6 +14,6 @@ Hopefully, the frontend build in upload tool do all the conversion for you.
 
 ## Bitmap specification
 
-[[/images/AboutPicture/AboutPicture03.png|AboutPicture02]]
+[[/images/AboutPicture/AboutPicture02.png|AboutPicture02]]
 
 [[/images/AboutPicture/AboutPicture03.png|AboutPicture03]]

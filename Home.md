@@ -1,5 +1,7 @@
 ##  Welcome to the ImagePainting3 wiki!
 
+[[/images/Home/Home01.png|Home01]]
+
 + [Electronic wiring](https://github.com/jbreizh/ImagePainting3/wiki/electronic-wiring)
 + [Build frame](https://github.com/jbreizh/ImagePainting3/wiki/Build-frame)
 + [ESP8266 code](https://github.com/jbreizh/ImagePainting3/wiki/ESP8266-code)
