@@ -3,8 +3,8 @@
 [[/images/UserManual/action.png|ACTION]]
 
 * **OPTIONS :**
-  * **Playlist?** ImagePainting3 will render the playlist
-  * **Trigger?** After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
+  * **Playlist ?** ImagePainting3 will render the playlist
+  * **Trigger ?** After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
 
 * **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen.
 * **Burn :** Set the LED Strip to the first column of the Bitmap for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen
@@ -16,8 +16,8 @@
 [[/images/UserManual/playlist.png|PLAYLIST]]
 
 * **PLAYLIST :** Select a saved playlist on the ESP8266 flash memory.
-  * **Restore** Restore the saved playlist from the ESP8266 flash memory.
-  * **Delete** Delete the saved playlist on the ESP8266 flash memory.
+  * **Restore :** Restore the saved playlist from the ESP8266 flash memory.
+  * **Delete :** Delete the saved playlist on the ESP8266 flash memory.
 
 * **PARAMETER LIST :** The parameter in the current playlist.
 
@@ -31,8 +31,8 @@
 [[/images/UserManual/parameter.png|PARAMETER]]
 
 * **PARAMETER :** Select a saved parameter on the ESP8266 flash memory.
-  * **Restore** Restore the saved parameter from the ESP8266 flash memory.
-  * **Delete** Delete the saved parameter on the ESP8266 flash memory.
+  * **Restore :** Restore the saved parameter from the ESP8266 flash memory.
+  * **Delete :** Delete the saved parameter on the ESP8266 flash memory.
 
 * **BITMAP :** Select a Bitmap on the ESP8266 flash memory.
   * **Start :** Select the beginning of your animation
@@ -53,17 +53,17 @@
   
 * **END :**
   * **Endoff ?** [x] Turn off the LED Strip when the animation is wait, pause/stop or end. Useful when the Bitmap doesn't end with a black line.
-  * **Endcolor?** [x] Set the LED Strip to **Color** when the animation is wait, pause/stop or end. Useful for special effect.
+  * **Endcolor ?** [x] Set the LED Strip to **Color** when the animation is wait, pause/stop or end. Useful for special effect.
 
 * **VERTICAL CUT :**
   * **Vertical Cut :** Number of column between two vertical cut during the animation.
-  * **Vertical Cut Off?** [x] The animation is vertical cut to blank each **Vertical Cut** column(s)
-  * **Vertical Cut Color?** [x] The animation is vertical cut to color each **Vertical Cut** column(s)
+  * **Vertical Cut Off ?** [x] The animation is vertical cut to blank each **Vertical Cut** column(s)
+  * **Vertical Cut Color ?** [x] The animation is vertical cut to color each **Vertical Cut** column(s)
 
 * **HORIZONTAL CUT :**
   * **Horizontal Cut :** Number of line between two horizontal cut during the animation.
-  * **Horizontal Cut Off?** [x] The animation is horizontal cut to blank each **Horizontal Cut** line(s)
-  * **Horizontal Cut Color?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
+  * **Horizontal Cut Off ?** [x] The animation is horizontal cut to blank each **Horizontal Cut** line(s)
+  * **Horizontal Cut Color ?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
   
 * **BOTTOM MENU :**
   * **Save :** Save current parameters on the ESP8266 flash memory.
@@ -106,14 +106,14 @@
 [[/images/UserManual/system.png|SYSTEM]]
 
 * **ESP8266 UPLOAD :** Select a file on your smartphone.
-  * **Upload :** Upload the selected file to the ESP8266.
+  * **Upload :** Upload the selected file to the ESP8266 flash memory.
   
 * **ESP8266 PIXELS :**
-  * **Pixels :** Number of pixels attach to the ESP8266. 
+  * **Pixels :** Number of pixels attach on the ESP8266. 
   
-* **ESP8266 FILELIST :** Select a file on the ESP8266.
+* **ESP8266 FILELIST :** Select a file on the ESP8266 flash memory.
   * **Size :** Size in byte of the selected file.
   * **Download :** Download the selected file to your smartphone.
-  * **Delete :** Delete the selected file from ESP8266.
+  * **Delete :** Delete the selected file from the ESP8266 flash memory..
 
-* **ESP8266 FILESYSTEM :** Memory use on the ESP8266.
+* **ESP8266 FILESYSTEM :** Memory use on the ESP8266 flash memory.
