@@ -1,4 +1,6 @@
-## ESP8266 address (Advance)
+## ESP8266 address (Advanced)
+
+**Default value :** Wifi in AP mode
 
 ```
 // Global Variable
