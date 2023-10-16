@@ -10,7 +10,7 @@
 
 [[/images/BuildFrame/BuildFrame01.png|BuildFrame01]]
 
-**WARNING :** ImagePainting 3 render bitmap from the side where the LED strip connect to the ESP8266. That means you will use your frame cable towards the ground.
+**WARNING :** ImagePainting render bitmap from the side where the LED strip connect to the ESP8266. That means you will use your frame cable towards the ground.
 
 * **Handle :**
 
