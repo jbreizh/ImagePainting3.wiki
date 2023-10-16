@@ -1,6 +1,6 @@
 ## Arduino IDE
 
-I still use the old Arduino 1 IDE as there is no littlefs plugin for the Arduino 2 IDE at the moment.
+**WARNING :** I still use the old Arduino 1 IDE as there is no littlefs plugin for the Arduino 2 IDE at the moment.
 
 You need to install the following board/tool/library :
 
