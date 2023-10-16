@@ -1,6 +1,6 @@
-## Wifi
+## Wifi (beginner)
 
-**Defaut value :** Wifi in AP mode
+**Default value :** Wifi in AP mode
 
 ```
 //#define STA       // Decomment this to use STA mode instead of AP
@@ -28,9 +28,9 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 
 * **SSID and PASSWORD :** you have to set your router ssid and password to use STA mode.
 
-## CORS ( Cross-Origin Resource Sharing )
+## CORS ( Cross-Origin Resource Sharing ) (advanced)
 
-**Defaut value :** CORS support disable
+**Default value :** CORS support disable
 
 ```
 //#define CORS      // Decomment this to support CORS
@@ -59,9 +59,9 @@ This section of the code define the CORS preflight :
 
 * **Access-Control-Allow-Methods :** Request method that ESP8266 allow.
 
-## LED Strip
+## LED Strip (beginner)
 
-**Defaut value :** Support for Dotstars (aka APA102)
+**Default value :** Support for Dotstars (aka APA102)
 
 ```
 #define FEATURE DotStarBgrFeature // Neopixels : NeoGrbFeature / Dotstars : DotStarBgrFeature
@@ -81,7 +81,7 @@ NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
 
 * **NUMPIXELS :** Choose the number of LED in your LED strip.
 
-## Push button
+## Push button (beginner)
 
 
 **Defaut value :** Push button enable
