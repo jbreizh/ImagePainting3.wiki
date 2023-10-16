@@ -84,7 +84,7 @@ NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
 ## Push button (beginner)
 
 
-**Defaut value :** Push button enable
+**Default value :** Push button enable
 
 ```
 #define BUTTON      // Decomment this to use BUTTON
