@@ -2,7 +2,7 @@
 
 ESP8266 is not powerful enough to handle compress format as jpeg, png... etc. So yours pictures has to follow a special organisation/format.
 
-Hopefully, the frontend build in upload tool do all the conversion for you.
+Hopefully, the frontend build in convert or generate tool do all the work for you.
 
 ## Picture on the ESP8266
 
