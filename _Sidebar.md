@@ -6,4 +6,5 @@
 + [Flash instruction](https://github.com/jbreizh/ImagePainting3/wiki/Flash-instruction)
 + [User Manual](https://github.com/jbreizh/ImagePainting3/wiki/User-Manual)
 + [About Picture](https://github.com/jbreizh/ImagePainting3/wiki/About-Picture)
++ [Advice](https://github.com/jbreizh/ImagePainting3/wiki/Advice)
 + [Examples](https://github.com/jbreizh/ImagePainting3/wiki/examples)
