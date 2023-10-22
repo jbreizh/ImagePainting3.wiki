@@ -21,6 +21,6 @@ You need to install the following board/tool/library :
 
 * Tweak the ESP8266 to max out its possibility. For exemple, for the Wemos D1, the CPU can be set to 160Mhz and the FS to 3MB.
 
-* Flash ImagePainting3 from the Arduino IDE.
+* Flash ImagePainting from the Arduino IDE.
 
 * Upload the data by clicking to "ESP8266 LittleFS Data Upload". 
