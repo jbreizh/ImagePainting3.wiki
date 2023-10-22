@@ -6,7 +6,7 @@
 //#define STA       // Decomment this to use STA mode instead of AP
 ```
 
-ImagePainting3 can operate in two separate mode :
+ImagePainting can operate in two separate mode :
 
 * **STA :** As STAtion. In this case, the ESP8266 will connect to your router and be another client of your network. You have to look at the serial monitor of the Arduino IDE during the boot of the ESP8266 to find its IP address. This is mainly for debug.
 
@@ -92,7 +92,7 @@ NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
 
 The 2 push buttons are optional. However, it's more convenient to launch your animation with a button than clicking on a touch screen.
 
-By default, ImagePainting3 handle the 2 push buttons (BTNA and BTNB) like this :
+By default, ImagePainting handle the 2 push buttons (BTNA and BTNB) like this :
 
 * **BTNA :** "short click" --> Play/Pause and "long click" --> Burn
 
