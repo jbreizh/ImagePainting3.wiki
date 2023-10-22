@@ -19,8 +19,8 @@
   * **Restore :** Restore the saved playlist from the ESP8266 flash memory.
   * **Delete :** Delete the saved playlist on the ESP8266 flash memory.
 
-* **PARAMETER LIST :** Give the duration of the playlist render.
-  * The parameter with duration in the current playlist.
+* **PARAMETER LIST :** The parameter with render duration in the current playlist. Give the render duration of the playlist.
+
 * **BOTTOM MENU :**
   * **Save :** Save playlist on the ESP8266 flash memory.
   * **Default :** Blank the playlist.
@@ -34,8 +34,8 @@
   * **Restore :** Restore the saved parameter from the ESP8266 flash memory.
   * **Delete :** Delete the saved parameter on the ESP8266 flash memory.
 
-* **BITMAP :** Give the duration of the parameter render.
-  * Select a Bitmap on the ESP8266 flash memory. In reality the Bitmap is turn +90° and render from top to bottom.
+* **BITMAP :** Select a Bitmap on the ESP8266 flash memory. Give the render duration of the parameter.
+  * **Warning :** In reality the Bitmap is turn +90° and render from top to bottom.
   * **Start :** Select the beginning of your animation
   * **Stop :** Select the end of your animation
 
