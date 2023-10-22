@@ -1,9 +1,83 @@
-![IMG_20230718_215006](https://github.com/jbreizh/imagepainting2/assets/2498942/8d171b2d-e30a-42ba-afe7-153094836647)
+## Normal animation
 
-![IMG_20230713_234134](https://github.com/jbreizh/imagepainting2/assets/2498942/fc2c3489-b808-4def-be5b-c0b08b55e59c)
+* **PARAMETER :**
+  * **Endoff ?** [x]
+* **ACTION :**
+  * **Play/pause :**
 
-![IMG_20230713_234247](https://github.com/jbreizh/imagepainting2/assets/2498942/8b342a94-4ff8-4f11-bfe9-7080e10dfd53)
+[[/images/Exemples/normal1.jpeg|normal1]]
 
-![IMG_20230713_234647](https://github.com/jbreizh/imagepainting2/assets/2498942/4685e9d4-2a52-4dac-a0c9-c58e3b097913)
+## Repeat animation
 
-![IMG_20230713_234950](https://github.com/jbreizh/imagepainting2/assets/2498942/c73e7c3a-06b8-4045-96b2-597a6c2c6639)
+* **PARAMETER :**
+  * **Endoff ?** [x]
+  * **Repeat ?** [x]
+* **ACTION :**
+  * **Play/pause :**
+  
+[[/images/Exemples/repeat1.jpeg|repeat1]]
+
+* **PARAMETER :**
+  * **Endoff ?** [x]
+  * **Bounce ?** [x]
+  * **Wait ?** [x]
+* **ACTION :**
+  * **Play/pause :**
+  
+[[/images/Exemples/repeat2.jpeg|repeat2]]
+
+* **PARAMETER :**
+  * **repeat ?** [x]
+  * **Wait ?** [x]
+* **ACTION :**
+  * **Play/pause :**
+
+[[/images/Exemples/repeat3.jpeg|repeat3]]
+
+## Before and after the animation
+
+* **PARAMETER :**
+* **ACTION :**
+  * **Burn :**
+  * **Play/pause :**
+
+[[/images/Exemples/end1.jpeg|end1]]
+
+* **PARAMETER :**
+  * **Endcolor ?** [x]
+* **ACTION :**
+  * **Light :**
+  * **Play/pause :**
+
+[[/images/Exemples/end2.jpeg|end2]]
+
+## Cut animation
+
+* **PARAMETER :**
+  * **Horizontal Cut Off ?** [x]
+* **ACTION :**
+  * **Burn :**
+  * **Play/pause :**
+
+[[/images/Exemples/cut1.jpeg|cut1]]
+
+* **PARAMETER :**
+  * **Endoff ?** [x]
+  * **Vertical Cut Off ?** [x]
+  * **Horizontal Cut Off ?** [x]
+* **ACTION :**
+  * **Play/pause :**
+
+[[/images/Exemples/cut2.jpeg|cut2]]
+
+## Playlist animation
+
+Different bitmaps with a normal animation.
+
+[[/images/Exemples/playlist1.jpeg|playlist1]]
+
+Same bimap with different cut option.
+
+[[/images/Exemples/playlist2.jpeg|playlist2]]
+
+
