@@ -3,7 +3,7 @@
 [[/images/UserManual/action.png|ACTION]]
 
 * **OPTIONS :**
-  * **Playlist ?** [x] ImagePainting3 will render the playlist
+  * **Playlist ?** [x] ImagePainting will render the playlist
   * **Trigger ?** [x] After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
 
 * **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen.
@@ -76,7 +76,7 @@
 [[/images/UserManual/convert.png|CONVERT]]
 
 * **FILE :** Select a file on your smartphone. Preview is for image only.
-  * **Warning :** This is normal that the default angle is +90°. ImagePainting3 will render it from top to bottom.
+  * **Warning :** This is normal that the default angle is +90°. ImagePainting will render it from top to bottom.
 
 * **OPTIONS :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
@@ -92,7 +92,7 @@
 [[/images/UserManual/generate.png|GENERATE]]
 
 * **EFFECT :** Select an effect to generate.
-  * **Warning :** This is normal that the default angle is +90°. ImagePainting3 will render it from top to bottom.
+  * **Warning :** This is normal that the default angle is +90°. ImagePainting will render it from top to bottom.
 
 * **OPTIONS :**
   * **Gamma :** Apply Gamma to the Bitmap which will appear darker on the smartphone than on the LED strip.
