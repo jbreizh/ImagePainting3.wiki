@@ -1,9 +1,11 @@
+Some detailed exemple to see what ImagePainting is able to do with some imagination.
+
 ## Normal animation
 
 * **PARAMETER :**
   * **Endoff ?** [x]
 * **ACTION :**
-  * **Play/pause :**
+  * **Play/pause**
 
 [[/images/Exemples/normal1.jpeg|normal1]]
 
@@ -13,7 +15,7 @@
   * **Endoff ?** [x]
   * **Repeat ?** [x]
 * **ACTION :**
-  * **Play/pause :**
+  * **Play/pause**
   
 [[/images/Exemples/repeat1.jpeg|repeat1]]
 
@@ -30,7 +32,7 @@
   * **repeat ?** [x]
   * **Wait ?** [x]
 * **ACTION :**
-  * **Play/pause :**
+  * **Play/pause**
 
 [[/images/Exemples/repeat3.jpeg|repeat3]]
 
@@ -38,16 +40,16 @@
 
 * **PARAMETER :**
 * **ACTION :**
-  * **Burn :**
-  * **Play/pause :**
+  * **Burn**
+  * **Play/pause**
 
 [[/images/Exemples/end1.jpeg|end1]]
 
 * **PARAMETER :**
   * **Endcolor ?** [x]
 * **ACTION :**
-  * **Light :**
-  * **Play/pause :**
+  * **Light**
+  * **Play/pause**
 
 [[/images/Exemples/end2.jpeg|end2]]
 
@@ -56,8 +58,8 @@
 * **PARAMETER :**
   * **Horizontal Cut Off ?** [x]
 * **ACTION :**
-  * **Burn :**
-  * **Play/pause :**
+  * **Burn**
+  * **Play/pause**
 
 [[/images/Exemples/cut1.jpeg|cut1]]
 
@@ -66,17 +68,17 @@
   * **Vertical Cut Off ?** [x]
   * **Horizontal Cut Off ?** [x]
 * **ACTION :**
-  * **Play/pause :**
+  * **Play/pause**
 
 [[/images/Exemples/cut2.jpeg|cut2]]
 
 ## Playlist animation
 
-Different bitmaps with a normal animation.
+* **Playlist :** Different bitmap with a normal animation.
 
 [[/images/Exemples/playlist1.jpeg|playlist1]]
 
-Same bimap with different cut option.
+* **Playlist :** Same bitmap with different cut option.
 
 [[/images/Exemples/playlist2.jpeg|playlist2]]
 
