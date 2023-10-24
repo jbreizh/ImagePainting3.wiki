@@ -1,6 +1,6 @@
 ## Action screen
 
-[[/images/UserManual/action.png|ACTION]]
+[[/images/FrontendManual/action.png|ACTION]]
 
 * **OPTIONS :**
   * **Playlist ?** [x] ImagePainting will render the playlist
@@ -13,7 +13,7 @@
 
 ## Playlist screen
 
-[[/images/UserManual/playlist.png|PLAYLIST]]
+[[/images/FrontendManual/playlist.png|PLAYLIST]]
 
 * **PLAYLIST :** Select a saved playlist on the ESP8266 flash memory.
   * **Restore :** Restore the saved playlist from the ESP8266 flash memory.
@@ -28,7 +28,7 @@
  
 ## Parameter screen
 
-[[/images/UserManual/parameter.png|PARAMETER]]
+[[/images/FrontendManual/parameter.png|PARAMETER]]
 
 * **PARAMETER :** Select a saved parameter on the ESP8266 flash memory.
   * **Restore :** Restore the saved parameter from the ESP8266 flash memory.
@@ -73,7 +73,7 @@
 
 ## Convert screen
 
-[[/images/UserManual/convert.png|CONVERT]]
+[[/images/FrontendManual/convert.png|CONVERT]]
 
 * **FILE :** Select a file on your smartphone. Preview is for image only.
   * **Warning :** This is normal that the default angle is +90°. ImagePainting will render it from top to bottom.
@@ -89,7 +89,7 @@
 
 ## Generate screen
 
-[[/images/UserManual/generate.png|GENERATE]]
+[[/images/FrontendManual/generate.png|GENERATE]]
 
 * **EFFECT :** Select an effect to generate.
   * **Warning :** This is normal that the default angle is +90°. ImagePainting will render it from top to bottom.
@@ -106,7 +106,7 @@
   
 ## System screen
 
-[[/images/UserManual/system.png|SYSTEM]]
+[[/images/FrontendManual/system.png|SYSTEM]]
 
 * **ESP8266 UPLOAD :** Select a file on your smartphone.
   * **Upload :** Upload the selected file to the ESP8266 flash memory.

@@ -1,6 +1,6 @@
 ## Introduction
 
-[[/images/ElectronicWiring/ElectronicWiring01.png|ElectronicWiring01]]
+[[/images/BuildElectronic/BuildElectronic01.png|BuildElectronic01]]
 
 * All the drawing/information are for the Wemos D1 mini and clone, if you use an other ESP8266 board read carefully its spec.
 
@@ -8,7 +8,7 @@
 
 ## Supplies
 
-[[/images/ElectronicWiring/ElectronicWiring02.png|ElectronicWiring02]]
+[[/images/BuildElectronic/BuildElectronic02.png|BuildElectronic02]]
 
 * **USB Battery bank :** I use sony CP-V3A for 119 LEDS. Take care of the output amps.
 
@@ -24,7 +24,7 @@
 
 ### WS2812(Neopixels)
 
-[[/images/ElectronicWiring/ElectronicWiring03.png|ElectronicWiring03]]
+[[/images/BuildElectronic/BuildElectronic03.png|BuildElectronic03]]
 
 * **LED Strip :** You must use GPIO3 PIN as specify [here](https://github.com/Makuna/NeoPixelBus/wiki/ESP8266-NeoMethods#neoesp8266dma800kbpsmethod)(label RX on Wemos D1 mini).
 
@@ -35,7 +35,7 @@
 ### APA102 (Dotstars)
 
 
-[[/images/ElectronicWiring/ElectronicWiring04.png|ElectronicWiring04]]
+[[/images/BuildElectronic/BuildElectronic04.png|BuildElectronic04]]
 
 * **LED Strip :** You must use the hardware SPI pin from your board (DATA = MOSI and CLOCK = SCLK). For the Wemos D1 mini MOSI is D7 and SCLK is D5.
 
@@ -45,7 +45,7 @@
 
 ## USB plug
 
-[[/images/ElectronicWiring/ElectronicWiring05.png|ElectronicWiring05]]
+[[/images/BuildElectronic/BuildElectronic05.png|BuildElectronic05]]
 
 * Take care of the polarity to avoid drama.
 
@@ -55,10 +55,10 @@
 
 * **ESP8266 board :**
 
-[[/images/ElectronicWiring/ElectronicWiring06.png|ElectronicWiring06]]
+[[/images/BuildElectronic/BuildElectronic06.png|BuildElectronic06]]
 
-[[/images/ElectronicWiring/ElectronicWiring07.png|ElectronicWiring07]]
+[[/images/BuildElectronic/BuildElectronic07.png|BuildElectronic07]]
 
 * **Button board :**
 
-[[/images/ElectronicWiring/ElectronicWiring08.png|ElectronicWiring08]]
+[[/images/BuildElectronic/BuildElectronic08.png|BuildElectronic08]]
