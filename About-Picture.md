@@ -1,6 +1,6 @@
 ## Introduction
 
-**Info :** the frontend  Convert or Generate screen do all the work for you. If you want to upload bitmap directly from the System screen, you need to read this.
+**Info :** The frontend  Convert or Generate screen do all the work for you. If you want to upload bitmap directly from the System screen, you need to read this.
 
 ESP8266 is not powerful enough to handle compress format as jpeg, png... etc. So yours pictures has to follow a special organisation/format.
 
