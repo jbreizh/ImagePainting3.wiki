@@ -12,4 +12,5 @@
   * [Frontend Manual](Frontend-Manual)
   * [Technical Advices](Technical-Advices)
   * [Shooting Advices](Shooting-Advices)
-  * [Examples](examples)
+  * [Cut Examples](Cut-Examples)
+  * [Examples](Examples)
