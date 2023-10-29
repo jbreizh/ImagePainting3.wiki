@@ -21,11 +21,11 @@ You can have a 3 m long assembly or a 1 m long, it's the same "ideal delay" as l
 
 I will consider a standard walking speed at 4 km/h = 1.11... m/s.
 
-* **30 pixels/m :** You need to anime (30 pixels/m) * (1.11... m/s) = 33.33... pixels/s. So the "ideal delay" would be (1000 ms) / 33.33... = **30 ms**
+* **30 pixels/m :** You need to anime (30 pixels/m) * (1.11... m/s) = 33.33... pixels/s. So the "ideal delay" would be (1000 ms) / (33.33... pixels/s) = **30 ms/pixel**
 
-* **60 pixels/m :** You need to anime (60 pixels/m) * (1.11... m/s) = 66.66... pixels/s. So the "ideal delay" would be (1000 ms) / 66.66... = **15 ms**
+* **60 pixels/m :** You need to anime (60 pixels/m) * (1.11... m/s) = 66.66... pixels/s. So the "ideal delay" would be (1000 ms) / (66.66... pixels/s) = **15 ms/pixel**
 
-* **144 pixels/m :** You need to anime (144 pixels/m) * (1.11... m/s) = 129.6 pixels/s. So the "ideal delay" would be (1000 ms) / 129.6 = **7.7 ms**
+* **144 pixels/m :** You need to anime (144 pixels/m) * (1.11... m/s) = 129.6 pixels/s. So the "ideal delay" would be (1000 ms) / (129.6 pixels/s)= **7.7 ms/pixel**
 
 Those "ideal delay" are good starting value to find your own "ideal delay".
 
