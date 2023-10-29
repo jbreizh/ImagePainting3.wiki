@@ -106,7 +106,7 @@ So i have take a decision (as it was simpler) : **Hcut always win over Vcut**.
 
 ## Alternate Cut
 
-* **Alternate ?** [ ] shift the horizontal cut during the vertical cut.
+* **Alternate ?** [x] shift the horizontal cut during the vertical cut.
 
 With the 8 previous combinations, alternate gives :
 
