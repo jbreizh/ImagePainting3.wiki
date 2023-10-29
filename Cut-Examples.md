@@ -12,9 +12,9 @@ For the examples, i choose white for color and 1 pixel cut for both vertical and
 
 ## Regular Cut
 
-* **Vertical Cut XXXX ?** [x] draw vertical columns in the bitmap : black columns for off and color columns for color.
+* **Vertical Cut XXXX ?** [x] draw vertical columns in the bitmap : black columns for off and colored columns for color.
 
-* **Horizontal Cut XXXX ?** [x] draw horizontal rows in the bitmap : black rows for off and color rows for color.
+* **Horizontal Cut XXXX ?** [x] draw horizontal rows in the bitmap : black rows for off and colored rows for color.
 
 Simple !!! In theory, but in reality this 4 options gives :
 
