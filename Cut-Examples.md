@@ -158,7 +158,7 @@ It's hard to explain so look carefully the examples.
 
 ### Vertical Cut Off + Horizontal Cut Off (unmodified)
 
-[[/images/CutExemples/CutExemples6.jpeg|CutExemples6]]
+[[/images/CutExemples/CutExemples06.jpeg|CutExemples06]]
 
 * **Vertical Cut Off ?** [x]
 * **Vertical Cut Color ?** [ ]
@@ -188,7 +188,7 @@ It's hard to explain so look carefully the examples.
 
 ### Vertical Cut Color + Horizontal Cut Color (unmodified)
 
-[[/images/CutExemples/CutExemples9.jpeg|CutExemples9]]
+[[/images/CutExemples/CutExemples09.jpeg|CutExemples09]]
 
 * **Vertical Cut Off ?** [ ]
 * **Vertical Cut Color ?** [x]
