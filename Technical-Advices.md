@@ -45,9 +45,9 @@ I have run some test for 200 x 356 pixels , delay = 0 ms (full speed) and the ES
 | **Vertical Cut Color** |         465 ms         |         467 ms         |         459 ms        |
 | **No Vertical cut**    |         586 ms         |         588 ms         |         578 ms        |
 
-588/356 = 1.65 ms per frame.
+(588 ms) / (356 pixels) = **1.65... ms/pixel**.
 
-**Conclusion :** ImagePainting is fast and precise even with 144 pixels/m that require an "ideal delay" of 7 ms. 200 pixels is easily handle with Dotstarts.
+**Conclusion :** ImagePainting is fast and precise even with 144 pixels/m that require an "ideal delay" of 7 ms/pixel. 200 pixels is easily handle with Dotstarts.
 
 * **Neopixels(WS2812) :**
 
@@ -57,6 +57,6 @@ I have run some test for 200 x 356 pixels , delay = 0 ms (full speed) and the ES
 | **Vertical Cut Color** |         2375 ms        |         2375 ms        |        2376 ms        |
 | **No Vertical cut**    |         2376 ms        |         2376 ms        |        2376 ms        |
 
-2376/356 = 6,67 ms per frame.
+(2376 ms) / (356 pixels) = **6,67 ms/pixel**.
 
-**Conclusion :** ImagePainting is just fast enough with 144 pixels/m that require an "ideal delay" of 7 ms and the precision may suffer. 200 pixels is the upper limit with Neopixels.
+**Conclusion :** ImagePainting is just fast enough with 144 pixels/m that require an "ideal delay" of 7 ms/pixel and the precision may suffer. 200 pixels is the upper limit with Neopixels.
