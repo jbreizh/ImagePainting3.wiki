@@ -4,9 +4,9 @@
 
 * Power on the ESP8266.
 
-* Search and connect to the  wifi network call "imagePainting" (no password require)
+* Search and connect to the  wifi network call "imagePainting" (no password require).
 
-* Open an internet browser and reach the ESP8266 at 192.168.1.1
+* Open an internet browser and reach the ESP8266 at 192.168.1.1 and load ImagePainting frontend.
 
 ## Button
 
