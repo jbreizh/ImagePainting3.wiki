@@ -35,7 +35,7 @@ Those "ideal delay" are good starting value to find your own "ideal delay".
 
 I try my best to keep the best performance and precision while adding lot of feature for a small ESP8266. The library [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) was a game changer with good performance and an inbuilt animator for precision.
 
-I have run some test for 200 x 356 pixels , delay = 0 ms (full speed) and the ESP8266 at 160Mhz :
+I have run some test for a bitmap of 200 x 356 pixels at full speed on an ESP8266 at 160Mhz :
 
 * **Dotstarts(APA102) :** 
 
