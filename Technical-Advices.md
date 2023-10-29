@@ -1,23 +1,23 @@
 ## Pixels
 
-**INFO :** 288pixels is an upper limit : big assembly, just a few bitmap capacity and a lot to process for the ESP8266 (Neopixels are too slow for 288pixels).
+**INFO :** 288 pixels is an upper limit : big assembly, just a few bitmap in the 3Mb flash and Neopixels are too slow for 288 pixels.
 
 Bigger is better, but not always :
 
-* **Size :** More pixels means a longer assembly and an assembly too long is painfull to transport and to use. I use a 2m assembly and i find it already too big...
+* **Size :** More pixels means a longer assembly and an assembly too long is painful to transport and to use. I use a 2m assembly and i find it already too big...
 
-* **Power :** More pixels means more amps and more amps means a big battery. With my 120 pixels assembly and an USB power bank, it will shut down if i power all the led at full brigthness...
+* **Power :** More pixels means more amps and more amps means a big battery. With my 120 pixels assembly and an USB power bank, it will shut down if i power all the led at full brightness...
 
 * **Weight :** Not the weight of the assembly, but the weight of the bitmap that grows pixels square. So with too many pixels, the storage (3Mb) and the processing power of the ESP8266 will suffer...
 
-In my opinion, the best assembly measure 1m to 2m. So with 144pixels/m, it will be between 144pixels and 288pixels with an ideal of 200pixels (1.4m long).
+In my opinion, the best assembly measure 1 m to 2 m. So with 144 pixels/m, it will be between 144 pixels and 288 pixels with an ideal of 200 pixels (1.4 m long).
 
 ## Delay
 
 **INFO :** I call delay the time in ms between the render of two consecutive line of the bitmap.
 
 The "ideal delay" only depend on the density of your LED strip (30, 60 or 144 pixels per meter) and your speed.
-You can have a 3m long assembly or a 1m long, it's the same "ideal delay" as long as the LED strip have the same density and you keep the same speed.
+You can have a 3 m long assembly or a 1 m long, it's the same "ideal delay" as long as the LED strip have the same density and you keep the same speed.
 
 I will consider a standard walking speed at 4 km/h = 1.11... m/s.
 
@@ -33,9 +33,9 @@ Those "ideal delay" are good starting value to find your own "ideal delay".
 
 **INFO :** I call performance fastest time in ms the bitmap can be render and precision the strict timing between the render of two consecutive line of the bitmap.
 
-I try my best to keep the best performance and precision while adding lot of feature for a small ESP8266. The library [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) was a game changer with good performance and an inbuild animator for precision.
+I try my best to keep the best performance and precision while adding lot of feature for a small ESP8266. The library [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) was a game changer with good performance and an inbuilt animator for precision.
 
-I have run some test for 200x356 pixels , delay = 0 ms (full speed) and the ESP8266 at 160Mhz :
+I have run some test for 200 x 356 pixels , delay = 0 ms (full speed) and the ESP8266 at 160Mhz :
 
 * **Dotstarts(APA102) :** 
 
@@ -47,7 +47,7 @@ I have run some test for 200x356 pixels , delay = 0 ms (full speed) and the ESP8
 
 588/356 = 1.65 ms per frame.
 
-**Conclusion :** ImagePainting is fast and precise even with 144 pixels/m that require an "ideal delay" of 7 ms. 200pixels is easily handle with Dotstarts.
+**Conclusion :** ImagePainting is fast and precise even with 144 pixels/m that require an "ideal delay" of 7 ms. 200 pixels is easily handle with Dotstarts.
 
 * **Neopixels(WS2812) :**
 
@@ -59,4 +59,4 @@ I have run some test for 200x356 pixels , delay = 0 ms (full speed) and the ESP8
 
 2376/356 = 6,67 ms per frame.
 
-**Conclusion :** ImagePainting is just fast enough with 144 pixels/m that require an "ideal delay" of 7 ms and the precision may suffer. 200pixels is the upper limit with Neopixels.
+**Conclusion :** ImagePainting is just fast enough with 144 pixels/m that require an "ideal delay" of 7 ms and the precision may suffer. 200 pixels is the upper limit with Neopixels.
