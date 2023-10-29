@@ -1,3 +1,13 @@
+## Wifi
+
+**Warning :** Recent version of Android ignore wifi network without internet. So if Android browser refuse to load ImagePainting at 192.168.1.1, try to disable cellular network.
+
+* Power on the ESP8266.
+
+* Search and connect to the  wifi network call "imagePainting" (no password require)
+
+* Open an internet browser and reach the ESP8266 at 192.168.1.1
+
 ## Button
 
 [[/images/BackendManual/BackendManual01.png|BackendManual01]]
