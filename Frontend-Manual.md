@@ -45,27 +45,27 @@
   * **Color :** Color use by **Wait ?** ; **Vertical Cut Color ?** ; **Horizontal Cut Color ?** ; **Endcolor ?** and the **Light** button.
   * **Invert ?** [x] The animation start with the end of the Bitmap
 
-* **REPEAT :**
-  * **Repeat :** Number of times the animation is render.
-  * **Wait :** Wait in pixels(frame) between repeat.
-  * **Repeat ?** [x] Activate the repetition according to **Repeat**
-  * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
-  * **Wait ?** [x] The animation is start after **Wait** px.
-  
 * **END :**
   * **Endoff ?** [x] Turn off the LED Strip when the animation is wait, pause/stop or end. Useful when the Bitmap doesn't end with a black line.
   * **Endcolor ?** [x] Set the LED Strip to **Color** when the animation is wait, pause/stop or end. Useful for special effect.
 
-* **VERTICAL CUT :**
+* **CUT :**
+  * **Warning :** Horizontal cut always render above Vertical cut.
   * **Vertical Cut :** Number of column between two vertical cut during the animation.
   * **Vertical Cut Off ?** [x] The animation is vertical cut to blank each **Vertical Cut** column(s)
   * **Vertical Cut Color ?** [x] The animation is vertical cut to color each **Vertical Cut** column(s)
-
-* **HORIZONTAL CUT :**
   * **Horizontal Cut :** Number of line between two horizontal cut during the animation.
   * **Horizontal Cut Off ?** [x] The animation is horizontal cut to blank each **Horizontal Cut** line(s)
   * **Horizontal Cut Color ?** [x] The animation is horizontal cut to color each **Horizontal Cut** line(s)
-  
+  * **Alternate ?** [x] Alternate horizontal cut according to vertical cut (mosaic effect) 
+
+* **REPEAT :**
+  * **Repeat :** Number of times the animation is render.
+  * **Repeat ?** [x] Activate the repetition according to **Repeat**
+  * **Bounce ?** [x] Activate the bounce (normal-invert-normal...etc) repetition according to **Repeat**
+  * **Wait :** Wait in pixels(frame) between repeat.
+  * **Wait ?** [x] The repeat is done after **Wait** px.
+ 
 * **BOTTOM MENU :**
   * **Save :** Save current parameters on the ESP8266 flash memory.
   * **Default :** Blank the parameter.
