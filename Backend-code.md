@@ -33,8 +33,10 @@ IPAddress apIP(192, 168, 1, 1); // wifi IP for AP mode
 **Default value :** Support for Dotstars (aka APA102)
 
 ```
-#define FEATURE DotStarBgrFeature // Neopixels : NeoGrbFeature / Dotstars : DotStarBgrFeature
-#define METHOD DotStarSpiMethod // Neopixels :Neo800KbpsMethod / Dotstars : DotStarSpiMethod
+#define FEATURE DotStarBgrFeature // Dotstars : DATA_PIN : MOSI / CLOCK_PIN :SCK (Wemos D1 mini DATA_PIN=D7(GREEN) CLOCK_PIN=D5 (Yellow))
+#define METHOD DotStarSpiMethod // Dotstars
+//#define FEATURE NeoGrbFeature // Neopixels : DATA_PIN : RDX0/GPIO3 (Wemos D1 mini DATA_PIN=RX)
+//#define METHOD Neo800KbpsMethod // Neopixels
 ```
 
 I have test with success Dotstars (aka APA102) and Neopixels (aka WS2812B). I have selected the fastest METHOD for this two type of LED, but you can find more options at the [NeoPixelBus](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neo-methods) dedicated page. If you have a problem with color try to select the right FEATURE : Brg, Grb, Rgb... are the order of the Red, Green and Blue component inside each LED which can vary.
@@ -45,6 +47,8 @@ This section of the code define the LED strip :
 // LED --------------
 const int NUMPIXELS = 119;
 NeoPixelBus<FEATURE, METHOD> STRIP(NUMPIXELS);
+NeoPixelAnimator ANIMATIONS(1); // NeoPixel animation management object
+NeoBitmapFile<FEATURE, fs::File> NEOBMPFILE;
 // end LED -----------
 ```
 
