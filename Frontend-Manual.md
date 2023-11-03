@@ -6,7 +6,7 @@
   * **Playlist ?** [x] ImagePainting will render the playlist
   * **Trigger ?** [x] After rendering an element of the playlist, you need to hit Play/Pause to render the next element.
 
-* **Light :** Set the LED Strip to **Color** to use it as a flashlight or for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen.
+* **Light :** Set the LED Strip to **End Color** to use it as a flashlight or for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen.
 * **Burn :** Set the LED Strip to the first column of the Bitmap for special effect. Stop your running animation. If Playlist? is true if will take the parameter of its first element, else it would take the current parameter from the Parameter screen
 * **Play/Pause :** Play or pause your running animation. If Playlist? is true if will render it, else it would render the current parameter from the Parameter screen
 * **Stop :** Turn off your LED Strip and Stop your running animation in any case.
