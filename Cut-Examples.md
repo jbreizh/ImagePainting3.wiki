@@ -1,6 +1,6 @@
 ## Introduction
 
-For the examples, i choose back and white for color and 1 pixel cut for both vertical and horizontal apply to this picture :
+For the examples, i choose black and white for color and 1 pixel cut for both vertical and horizontal apply to this picture :
 
 [[/images/CutExemples/CutExemples00.jpeg|CutExemples00]]
 

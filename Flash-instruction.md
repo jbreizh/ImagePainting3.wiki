@@ -1,13 +1,11 @@
 ## Arduino IDE
 
-**WARNING :** I still use the old Arduino 1 IDE as there is no littlefs plugin for the Arduino 2 IDE at the moment.
-
 You need to install the following board/tool/library :
 
 * [ESP8266](https://github.com/esp8266/Arduino) - The ESP8266 core for Arduino
 
-* [arduino-esp8266littlefs-plugin](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin) - The Arduino plugin to upload LittleFS filesystems to ESP8266
- 
+* [arduino-esp8266littlefs-plugin](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin) for IDE1 or [arduino-littlefs-upload](https://github.com/earlephilhower/arduino-littlefs-upload) for IDE2 - The Arduino plugin to upload LittleFS filesystems to ESP8266
+
 * [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) - The Adafruit enhanced NeoPixel support library
 
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) - The JSON library for Arduino
